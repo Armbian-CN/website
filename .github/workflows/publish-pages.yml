@@ -23,7 +23,7 @@ jobs:
       - name: Stage static files
         run: |
           mkdir site
-          cp index.html styles.css site/
+          cp index.html styles.css hero-pcb.jpg site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site

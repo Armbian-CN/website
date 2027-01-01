@@ -8,3 +8,4 @@ services:
     volumes:
       - ./index.html:/usr/share/nginx/html/index.html:ro
       - ./styles.css:/usr/share/nginx/html/styles.css:ro
+      - ./hero-pcb.jpg:/usr/share/nginx/html/hero-pcb.jpg:ro
